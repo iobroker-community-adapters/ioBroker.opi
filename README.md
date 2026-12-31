@@ -66,6 +66,7 @@ On configuration page you can select following modules:
 	### **WORK IN PROGRESS**
 -->
 ### **WORK IN PROGRESS**
+- (@GermanBluefox) Fixed: the adapter did not start with current versions of js-controller (`utils.Adapter is not a function`) and ignored its settings
 - (copilot) Adapter requires node.js >= 22.19.0 now
 - (mcm1957) Adapter requires node.js >= 18 and js-controller >= 5 now
 - (mcm1957) Dependencies have been updated

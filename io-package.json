@@ -77,7 +77,7 @@
       }
     },
     "mode": "daemon",
-    "platform": "javascript/Node.js",
+    "platform": "Javascript/Node.js",
     "os": [
       "linux"
     ],

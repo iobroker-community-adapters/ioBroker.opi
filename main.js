@@ -4,7 +4,7 @@
  *      License: MIT
  */
 
-var utils   = require(__dirname + '/lib/utils'); // Get common adapter utils
+var utils   = require('@iobroker/adapter-core'); // Get common adapter utils
 
 
 
@@ -72,10 +72,13 @@ var objects;
 var exec;
 var opi      = {};
 var table    = {};
-var config   = adapter.config;
+var config;
 var oldstyle = false;
 
 function main() {
+    // adapter.config is filled only when the adapter is ready
+    config = adapter.config;
+
     // TODO: Check which Objects we provide
     setInterval(parser, adapter.config.interval || 60000);
 
@@ -96,10 +99,6 @@ function parser() {
 
     adapter.log.debug('start parsing');
 
-    // Workaround, WebStorm
-    if (config === undefined) {
-        config = adapter.config;
-    }
     for (var c in config) {
         if (!config.hasOwnProperty(c)) continue;
 
